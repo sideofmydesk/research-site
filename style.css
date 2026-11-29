@@ -107,6 +107,7 @@ pre {
 .signup { background: var(--accent-soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 24px 22px; }
 .signup h2 { margin: 0; font-size: var(--step-1); }
 .signup p { margin: 8px 0 0; color: var(--muted); }
+.signup .signup-more { margin-top: 14px; font-size: var(--step--1); }
 .signup-form { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 .signup-form label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .signup-form input { flex: 1 1 16rem; min-width: 0; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 10px 16px; }
