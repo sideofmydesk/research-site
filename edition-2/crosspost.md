@@ -1,4 +1,4 @@
-*Originally published at [Side of My Desk Research](https://research.sideofmydesk.com/edition-2/).*
+*Originally published at [Side Of My Desk™ Research](https://research.sideofmydesk.com/edition-2/).*
 
 ## What I asked
 
@@ -87,4 +87,4 @@ Run more rounds with effort pinned, add a mid-run change of spec, and score each
 
 **Funding.** The runs cost about $45, paid partly from promotional API credit that Anthropic granted to my account and partly from credit I bought. Apart from that credit and my own Anthropic subscription, I have no financial tie to Anthropic, and none to the makers of Gas Town or Orchestrator.inc. None of them had any part in this work.
 
-Independent work by Side of My Desk LLC; views are my own, not my employer's.
+Independent work by Side Of My Desk™ LLC; views are my own, not my employer's.
