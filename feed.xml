@@ -5,11 +5,19 @@
   <link href="https://research.sideofmydesk.com/feed.xml" rel="self"/>
   <link href="https://research.sideofmydesk.com/"/>
   <id>https://research.sideofmydesk.com/</id>
-  <updated>2026-11-18T12:00:00Z</updated>
+  <updated>2026-12-02T13:00:00Z</updated>
   <author>
     <name>Ian J Michel</name>
     <email>research@sideofmydesk.com</email>
   </author>
+  <entry>
+    <title>Research Edition 2: Do Multi-Agent Dashboards Make Claude Code Faster?</title>
+    <link href="https://research.sideofmydesk.com/edition-2/"/>
+    <id>https://research.sideofmydesk.com/edition-2/</id>
+    <published>2026-12-02T13:00:00Z</published>
+    <updated>2026-12-02T13:00:00Z</updated>
+    <summary>We tested Agent Teams, Gas Town and Orchestrator.inc against one plain Claude Code session, building the same three Web-Bench apps twice on Claude Sonnet 5.5. Two tools finished 1.2 to 2.0 times as fast, at 1.2 to 1.6 times the cost, and passed about the same number of tests. Gas Town did not finish in either round.</summary>
+  </entry>
   <entry>
     <title>Research Edition 1: Does the Official Code-Review Plugin Still Help?</title>
     <link href="https://research.sideofmydesk.com/edition-1/"/>

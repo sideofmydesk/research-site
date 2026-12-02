@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Do Multi-Agent Dashboards Make Claude Code Faster? | Side of My Desk Research</title>
+<meta name="description" content="Agent Teams, Gas Town and Orchestrator.inc against one plain Claude Code session, building the same three Web-Bench apps twice on Sonnet 5.5. Two tools finished 1.2 to 2.0 times as fast, at 1.2 to 1.6 times the cost.">
+<link rel="canonical" href="https://research.sideofmydesk.com/edition-2/">
+<meta property="og:title" content="Do Multi-Agent Dashboards Make Claude Code Faster?">
+<meta property="og:description" content="Three multi-agent tools and one plain Claude Code session built the same three apps, twice. Two tools were faster for more money; one did not finish.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://research.sideofmydesk.com/edition-2/">
+<meta property="og:image" content="https://research.sideofmydesk.com/edition-2/figures/fig-01-minutes.png">
+<!-- Google Scholar -->
+<meta name="citation_title" content="Do Multi-Agent Dashboards Make Claude Code Faster? Three Tools and One Plain Session on Three Web-Bench Apps">
+<meta name="citation_author" content="Michel, Ian J">
+<meta name="citation_publication_date" content="2026/12/02">
+<meta name="citation_technical_report_institution" content="Side of My Desk LLC">
+<meta name="citation_technical_report_number" content="Research Edition 2">
+<meta name="citation_pdf_url" content="https://research.sideofmydesk.com/edition-2/michel-2026-multi-agent-dashboards.pdf">
+<meta name="citation_doi" content="10.5281/zenodo.24632326">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%232c6a4d'/%3E%3Crect x='4' y='15' width='20' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='14' y='6' width='8' height='9' rx='1' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Side of My Desk Research" href="/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Do Multi-Agent Dashboards Make Claude Code Faster? Three Tools and One Plain Session on Three Web-Bench Apps",
+  "author": {"@type": "Person", "name": "Ian J Michel", "email": "research@sideofmydesk.com", "sameAs": "https://www.linkedin.com/in/ianmichel/", "affiliation": {"@type": "Organization", "name": "Side of My Desk LLC"}},
+  "datePublished": "2026-12-02",
+  "publisher": {"@type": "Organization", "name": "Side of My Desk LLC", "url": "https://sideofmydesk.com/"},
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://research.sideofmydesk.com/edition-2/",
+  "identifier": "https://doi.org/10.5281/zenodo.24632326",
+  "encoding": {"@type": "MediaObject", "contentUrl": "https://research.sideofmydesk.com/edition-2/michel-2026-multi-agent-dashboards.pdf", "encodingFormat": "application/pdf"}
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Side of My Desk Research, home">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="2" y="15" width="24" height="3" rx="1.5" fill="currentColor"/><rect x="5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="20.5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="14" y="5" width="9" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 8.5h4M16.5 11.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Side of My Desk <span>Research</span>
+    </a>
+    <a class="head-link" href="/">All editions</a>
+  </div>
+</header>
+
+<main id="main">
+  <article class="wrap">
+    <div class="intro col">
+      <p class="eyebrow">Research Edition 2</p>
+      <h1>Do Multi-Agent Dashboards Make Claude Code Faster?</h1>
+      <p class="lede">Three tools and one plain session on three Web-Bench apps.</p>
+      <p class="meta-line">Ian J Michel &middot; Side of My Desk LLC &middot; 2 December 2026 &middot; Version 1.0 &middot; DOI <a href="https://doi.org/10.5281/zenodo.24632326">10.5281/zenodo.24632326</a></p>
+      <div class="actions">
+        <a class="btn" href="michel-2026-multi-agent-dashboards.pdf">Read the full paper (PDF)</a>
+        <a class="btn" href="https://youtu.be/PNx_C3-96yI">Watch the video walkthrough</a>
+        <a href="https://github.com/sideofmydesk/agentic-dashboards-eval">Code and results</a>
+      </div>
+    </div>
+
+    <ul class="keys" aria-label="Headline numbers">
+      <li><div class="num">1.2&ndash;2.0&times;</div><div class="what">as fast as one plain Claude Code session, for the two tools that finished</div></li>
+      <li><div class="num">1.2&ndash;1.6&times;</div><div class="what">what those two tools cost, compared with one plain session</div></li>
+      <li><div class="num">230&ndash;236</div><div class="what">hidden tests passed out of 245 by every setup that finished, the plain session included</div></li>
+      <li><div class="num">53&ndash;56%</div><div class="what">of Gas Town&rsquo;s budget spent on supervising sessions; it did not finish in either round</div></li>
+    </ul>
+
+    <div class="col">
+      <h2>Summary</h2>
+      <p>Many new tools let one person run several AI coding agents at once. They are often called dashboards. The promise is simple: split the work, and it gets done sooner. We wanted to know what that buys in practice, and what it costs.</p>
+      <p>We tested three such tools for Claude Code, Anthropic&rsquo;s AI coding tool: the Agent Teams switch built into Claude Code, Gas Town, and Orchestrator.inc. In the Claude Code version we ran, the Agent Teams switch started named background helpers rather than a team with a shared task list; we keep its name because that is the switch we turned on. Plain Claude Code, with no helpers, was the control. Each one got the same job: build three apps from the Web-Bench benchmark at the same time, in one repository. That is 61 tasks, scored by 245 hidden browser tests. Every task also added a line to one shared file, so the tools had to deal with merge conflicts. Every session used Claude Sonnet 5.5, with no person approving anything. We ran the whole set twice, 8 runs in all.</p>
+      <p>Two of the tools finished faster than plain Claude Code. In the second round, Orchestrator.inc took 8.1 minutes and Agent Teams 11.0, against 15.8 for the control. Across both rounds the two were 1.2 to 2.0 times as fast as the control, at 1.2 to 1.6 times the cost. Every setup that finished passed 230 to 236 of the 245 tests, so the pass rate did not tell them apart. Plain Claude Code was the cheapest per passing test in both rounds.</p>
+      <p>Gas Town did not finish in either round. It spent 53% to 56% of its budget on sessions that supervise the builders, and it stalled with finished work waiting to be merged. The code from every tool that finished looked much the same on standard quality measures.</p>
+
+      <div class="note">
+        <p><strong>Read this as a first look.</strong> It is a small study: two runs per tool, on one computer. The tools used different effort settings, and one run used a newer Claude Code version. We did not set pass marks ahead of time. The results are not a verdict on any tool.</p>
+      </div>
+    </div>
+
+    <div class="col"><h2>Two tools finished sooner</h2>
+      <p>The work split cleanly into three apps, and every tool that finished gave each app its own builder. Even so, no tool came near three times as fast. Each round is compared with its own control run, because the control was also faster in round 2.</p></div>
+    <figure>
+      <img src="figures/fig-01-minutes.png" alt="Bar chart of minutes from prompt to done. Claude Code control: 20.4 in round 1, 15.8 in round 2. Agent Teams: 10.2 and 11.0. Orchestrator.inc: 16.9 and 8.1. Gas Town was stopped at 34.0 and 91.1 minutes." width="1500" height="840" loading="lazy">
+      <figcaption>Minutes from the prompt to the agent saying it was done. Gas Town did not finish; its bars show when it was stopped.</figcaption>
+    </figure>
+
+    <div class="col"><h2>The pass rate did not separate them</h2>
+      <p>Every setup that finished passed about the same number of hidden tests. Running more agents bought time, not more passing tests.</p></div>
+    <figure>
+      <img src="figures/fig-02-tests-passed.png" alt="Bar chart of hidden tests passed out of 245. Claude Code control: 233 and 234. Agent Teams: 230 and 236. Orchestrator.inc: 236 and 234. Gas Town: 77 and 57." width="1500" height="840" loading="lazy">
+      <figcaption>Hidden tests passed out of 245, both rounds. One app tops out at 89 of its 91 tests because of a flaw in one task.</figcaption>
+    </figure>
+
+    <div class="col"><h2>One plain session was the cheapest per passing test</h2>
+      <p>Every tool cost more than the control. The two that finished cost 1.2 to 1.6 times as much.</p></div>
+    <figure>
+      <img src="figures/fig-03-cost-per-passing-test.png" alt="Bar chart of cost per passing test in US dollars. Claude Code control: 0.0117 and 0.0091. Agent Teams: 0.0166 and 0.0146. Orchestrator.inc: 0.0137 and 0.0111. Gas Town: 0.0671 and 0.1101." width="1500" height="840" loading="lazy">
+      <figcaption>Cost per passing test in US dollars, priced from every model call at list rates.</figcaption>
+    </figure>
+
+    <div class="col"><h2>Supervision has a price</h2>
+      <p>In Agent Teams and Orchestrator.inc the planner took 4% to 10% of the bill. In Gas Town the Mayor and its other supervising sessions took 53% to 56%, more than the three builders spent.</p>
+      <p>Gas Town built its first batch quickly, then stalled with finished work waiting: about 15 minutes in round 1 and about 55 minutes in round 2, with nobody touching it. Its design aims at long-running work, which a 90-minute race tests only narrowly.</p></div>
+    <figure>
+      <img src="figures/fig-04-planner-share.png" alt="Bar chart of the share of each run's cost spent on planning and supervision. Agent Teams: 5.8 and 3.8 percent. Orchestrator.inc: 7.4 and 9.9 percent. Gas Town: 52.8 and 56.4 percent." width="1500" height="840" loading="lazy">
+      <figcaption>Share of each run&rsquo;s cost spent by planning and supervising sessions.</figcaption>
+    </figure>
+
+    <div class="col"><h2>Merging is where the tools differed most</h2>
+      <p>All three tools gave each app its own builder in its own git worktree. Agent Teams merged the branches at the end and sorted out its own changelog clashes. Orchestrator.inc had its workers rebase onto main and fast-forward, with no merge commits at all. Gas Town&rsquo;s merging step is where it stalled.</p>
+      <p>The code from every tool that finished looked much the same: 3,060 to 3,376 lines, mean cyclomatic complexity near 2, and no file over 300 lines. Agent Teams had the fewest code smells in both rounds. No tool wrote tests of its own, because the prompt did not ask for them.</p></div>
+
+    <div class="col end">
+      <h2>What to do with this</h2>
+      <ul>
+        <li><strong>If wall-clock time matters most,</strong> the two tools that finished ran 1.2 to 2.0 times as fast as one plain session here, at 1.2 to 1.6 times the cost.</li>
+        <li><strong>If the bill matters more,</strong> one plain session was hard to beat on cost per passing test.</li>
+        <li><strong>Watch how a tool merges work,</strong> and whether it can stall, before you depend on it.</li>
+        <li><strong>Set the effort level yourself</strong> when you compare tools. We did not, and some of the gaps may come from that.</li>
+      </ul>
+
+      <h2>Read more</h2>
+      <ul>
+        <li><a href="michel-2026-multi-agent-dashboards.pdf">The full paper (PDF)</a>, with every table, the code-quality measures, the limits, and the earlier work it builds on</li>
+        <li><a href="https://github.com/sideofmydesk/agentic-dashboards-eval">Code and results</a>: the test harness, the prompts, the scoring programs and the data for every run</li>
+      </ul>
+
+      <h2>Cite this</h2>
+      <pre>@techreport{michel2026multiagentdashboards,
+  author      = {Michel, Ian J},
+  title       = {Do Multi-Agent Dashboards Make Claude Code Faster?
+                 Three Tools and One Plain Session on Three Web-Bench Apps},
+  institution = {Side of My Desk LLC},
+  number      = {Research Edition 2},
+  year        = {2026},
+  month       = dec,
+  doi         = {10.5281/zenodo.24632326},
+  url         = {https://research.sideofmydesk.com/edition-2/}
+}</pre>
+
+      <h2>About the author</h2>
+      <p>Ian J Michel is a software engineer with more than twenty years of experience and the writer of Side of My Desk Research. <a href="https://www.linkedin.com/in/ianmichel/" rel="me">Ian J Michel on LinkedIn</a>.</p>
+      <p class="fine">Independent work by Side of My Desk LLC; views are my own, not my employer&rsquo;s.</p>
+
+      <h2>About this work</h2>
+      <p class="fine">This study was done with a great deal of help from Claude Code, Anthropic&rsquo;s AI coding tool. Under the author&rsquo;s direction it wrote the testing programs, set up and ran the tools, did the analysis, and drafted the paper and this page. The author made the design choices, did the steps in each tool&rsquo;s interface that needed a person, and is responsible for what they say. One of the tools tested, the control, the model every tool ran on, and the assistant that helped all come from one company.</p>
+      <p class="fine">The runs cost about $45, paid partly from promotional API credit that Anthropic granted to the author&rsquo;s account and partly from credit the author bought. Apart from that credit and the author&rsquo;s own Anthropic subscription, the author has no financial tie to Anthropic, and none to the makers of Gas Town or Orchestrator.inc. None of them had any part in this work.</p>
+      <p class="fine">Questions and corrections: <a href="mailto:research@sideofmydesk.com">research@sideofmydesk.com</a>. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
+  </article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>&copy; 2026 Side of My Desk LLC, Connecticut &middot; <a href="https://sideofmydesk.com/">sideofmydesk.com</a></span>
+    <span><a href="https://www.linkedin.com/in/ianmichel/" rel="me">Ian J Michel on LinkedIn</a> &middot; No tracking or cookies on this site.</span>
+    <span class="foot-note">Independent work by Side of My Desk LLC; views are my own, not my employer&rsquo;s.</span>
+  </div>
+</footer>
+</body>
+</html>
