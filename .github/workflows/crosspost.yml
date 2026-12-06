@@ -1,0 +1,83 @@
+name: Cross-post edition
+# Posts a new edition's crosspost.md to DEV and Hashnode, canonical to research.sideofmydesk.com.
+# Runs when an edition's crosspost.md is added on main, or by hand. Never on a schedule.
+# Publishing on push happens only while the repo variable CROSSPOST_ENABLED is "true";
+# otherwise the push run is a dry run. Each site is skipped if it already has the post.
+on:
+  push:
+    branches: [main]
+    paths: ["edition-*/crosspost.md"]
+  pull_request:
+    paths: ["edition-*/**", "scripts/crosspost.py", "tests/**", ".github/workflows/crosspost.yml"]
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "Edition folder, e.g. edition-3"
+        required: true
+      mode:
+        description: "dry-run checks the files and both sites. publish posts."
+        type: choice
+        options: [dry-run, publish]
+        default: dry-run
+permissions:
+  contents: read
+concurrency:
+  group: crosspost
+  cancel-in-progress: false
+jobs:
+  crosspost:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Pick edition
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          INPUT_EDITION: ${{ inputs.edition }}
+          INPUT_MODE: ${{ inputs.mode }}
+          ENABLED: ${{ vars.CROSSPOST_ENABLED }}
+        run: |
+          set -euo pipefail
+          case "$EVENT" in
+            workflow_dispatch)
+              editions="$INPUT_EDITION"; mode="$INPUT_MODE" ;;
+            push)
+              if [ -z "${BEFORE:-}" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+                base=HEAD~1
+              else
+                base="$BEFORE"
+              fi
+              editions=$(git diff --name-only --diff-filter=A "$base" HEAD -- 'edition-*/crosspost.md' | xargs -r -n1 dirname)
+              mode=dry-run
+              if [ "${ENABLED:-}" = "true" ]; then mode=publish; fi ;;
+            *)
+              editions=$(ls -d edition-*/ | tr -d /); mode=dry-run ;;
+          esac
+          for e in $editions; do
+            if ! printf '%s' "$e" | grep -Eq '^edition-[0-9]+$' || [ ! -d "$e" ]; then
+              echo "::error::$e is not an edition folder"; exit 1
+            fi
+          done
+          { echo "editions=$(echo $editions)"; echo "mode=$mode"; } >> "$GITHUB_OUTPUT"
+          echo "Editions: ${editions:-none}, mode: $mode"
+
+      - name: Cross-post
+        if: steps.pick.outputs.editions != ''
+        env:
+          DEV_API_KEY: ${{ github.event_name != 'pull_request' && secrets.DEV_API_KEY || '' }}
+          HASHNODE_TOKEN: ${{ github.event_name != 'pull_request' && secrets.HASHNODE_TOKEN || '' }}
+          EDITIONS: ${{ steps.pick.outputs.editions }}
+          MODE: ${{ steps.pick.outputs.mode }}
+        run: |
+          set -euo pipefail
+          for e in $EDITIONS; do
+            python3 scripts/crosspost.py "$e" --mode "$MODE" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
