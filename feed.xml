@@ -5,11 +5,19 @@
   <link href="https://research.sideofmydesk.com/feed.xml" rel="self"/>
   <link href="https://research.sideofmydesk.com/"/>
   <id>https://research.sideofmydesk.com/</id>
-  <updated>2026-12-02T13:00:00Z</updated>
+  <updated>2026-12-10T01:00:00Z</updated>
   <author>
     <name>Ian J Michel</name>
     <email>research@sideofmydesk.com</email>
   </author>
+  <entry>
+    <title>Research Edition 3: Do Frontier AI Proofs Read Like a Mathematician's?</title>
+    <link href="https://research.sideofmydesk.com/edition-3/"/>
+    <id>https://research.sideofmydesk.com/edition-3/</id>
+    <published>2026-12-10T01:00:00Z</published>
+    <updated>2026-12-10T01:00:00Z</updated>
+    <summary>Three Claude models wrote proofs of 24 theorems that have short published human proofs, and AI judges compared each correct AI proof with the human one under a pre-registered plan. Against plain AI proofs the human proof won 0.70 of comparisons; against proofs asked to be simple or simplified afterwards, about 0.40. Two of the plan's own checks failed, so read it as a first look.</summary>
+  </entry>
   <entry>
     <title>Research Edition 2: Do Multi-Agent Dashboards Make Claude Code Faster?</title>
     <link href="https://research.sideofmydesk.com/edition-2/"/>
