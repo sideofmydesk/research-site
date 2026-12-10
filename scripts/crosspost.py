@@ -84,6 +84,16 @@ def _title_from_index(edition_dir: Path) -> str:
     return html.unescape(match.group(1)).split(" | ")[0].strip() if match else ""
 
 
+def reply_excerpt(raw: bytes, limit: int = 300) -> str:
+    """A short, single-line excerpt of a site's reply, with any secret masked."""
+    text = re.sub(r"\s+", " ", raw.decode(errors="replace")).strip()[:limit]
+    for name in ("DEV_API_KEY", "HASHNODE_TOKEN"):
+        secret = os.environ.get(name)
+        if secret:
+            text = text.replace(secret, "***")
+    return text or "(blank)"
+
+
 def http_json(url: str, *, method: str = "GET", headers: dict | None = None,
               payload: dict | None = None, attempts: int = 3) -> object:
     data = json.dumps(payload).encode() if payload is not None else None
@@ -96,7 +106,15 @@ def http_json(url: str, *, method: str = "GET", headers: dict | None = None,
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
                 raw = resp.read()
-                return json.loads(raw) if raw else None
+                if not raw:
+                    return None
+                try:
+                    return json.loads(raw)
+                except json.JSONDecodeError as err:
+                    raise CrosspostError(
+                        f"{method} {url} -> HTTP {resp.status} "
+                        f"({resp.headers.get('Content-Type', 'no content type')}) "
+                        f"from {resp.geturl()}, not JSON: {reply_excerpt(raw)}") from err
         except urllib.error.HTTPError as err:
             retryable = err.code == 429 or err.code >= 500
             if not retryable or attempt == attempts:

@@ -116,5 +116,22 @@ class Payloads(unittest.TestCase):
         self.assertEqual(h.call_args.kwargs["headers"], {"Authorization": "tok"})
 
 
+    def test_http_json_reports_non_json_reply_without_secrets(self):
+        class Resp:
+            status = 200
+            headers = {"Content-Type": "text/html"}
+            def read(self): return b"<html>\n  Playground  tok-secret </html>"
+            def geturl(self): return "https://gql.example/"
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+        with mock.patch.dict(crosspost.os.environ, {"HASHNODE_TOKEN": "tok-secret"}), \
+                mock.patch.object(crosspost.urllib.request, "urlopen", return_value=Resp()):
+            with self.assertRaises(crosspost.CrosspostError) as ctx:
+                crosspost.http_json("https://gql.example", method="POST", payload={})
+        msg = str(ctx.exception)
+        self.assertIn("HTTP 200 (text/html) from https://gql.example/, not JSON", msg)
+        self.assertIn("Playground", msg)
+        self.assertNotIn("tok-secret", msg)
+
 if __name__ == "__main__":
     unittest.main()
