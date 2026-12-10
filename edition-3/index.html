@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Do Frontier AI Proofs Read Like a Mathematician&rsquo;s? | Side Of My Desk&trade; Research</title>
+<meta name="description" content="Three Claude models wrote proofs of 24 theorems that have short published human proofs, and AI judges compared each correct AI proof with the human one. Asked for a simple proof, the models held the human proof to about 4 wins in 10.">
+<link rel="canonical" href="https://research.sideofmydesk.com/edition-3/">
+<meta property="og:title" content="Do Frontier AI Proofs Read Like a Mathematician&rsquo;s?">
+<meta property="og:description" content="Three Claude models against published human proofs of 24 theorems, under a pre-registered plan. How you ask mattered most.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://research.sideofmydesk.com/edition-3/">
+<meta property="og:image" content="https://research.sideofmydesk.com/edition-3/figures/fig-01-win-rate-by-prompt.png">
+<!-- Google Scholar -->
+<meta name="citation_title" content="Do Frontier AI Proofs Read Like a Mathematician&rsquo;s? Three Claude Models Against Published Human Proofs of 24 Theorems">
+<meta name="citation_author" content="Michel, Ian J">
+<meta name="citation_publication_date" content="2026/12/09">
+<meta name="citation_technical_report_institution" content="Side Of My Desk&trade; LLC">
+<meta name="citation_technical_report_number" content="Research Edition 3">
+<meta name="citation_pdf_url" content="https://research.sideofmydesk.com/edition-3/michel-2026-proof-simplicity.pdf">
+<meta name="citation_doi" content="10.5281/zenodo.25028323">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%232c6a4d'/%3E%3Crect x='4' y='15' width='20' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='14' y='6' width='8' height='9' rx='1' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Side Of My Desk&trade; Research" href="/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Do Frontier AI Proofs Read Like a Mathematician's? Three Claude Models Against Published Human Proofs of 24 Theorems",
+  "author": {"@type": "Person", "name": "Ian J Michel", "email": "research@sideofmydesk.com", "sameAs": "https://www.linkedin.com/in/ianmichel/", "affiliation": {"@type": "Organization", "name": "Side Of My Desk™ LLC"}},
+  "datePublished": "2026-12-09",
+  "publisher": {"@type": "Organization", "name": "Side Of My Desk™ LLC", "url": "https://sideofmydesk.com/"},
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://research.sideofmydesk.com/edition-3/",
+  "identifier": "https://doi.org/10.5281/zenodo.25028323",
+  "encoding": {"@type": "MediaObject", "contentUrl": "https://research.sideofmydesk.com/edition-3/michel-2026-proof-simplicity.pdf", "encodingFormat": "application/pdf"}
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Side Of My Desk&trade; Research, home">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="2" y="15" width="24" height="3" rx="1.5" fill="currentColor"/><rect x="5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="20.5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="14" y="5" width="9" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 8.5h4M16.5 11.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Side Of My Desk&trade; <span>Research</span>
+    </a>
+    <a class="head-link" href="/">All editions</a>
+  </div>
+</header>
+
+<main id="main">
+  <article class="wrap">
+    <div class="intro col">
+      <p class="eyebrow">Research Edition 3</p>
+      <h1>Do Frontier AI Proofs Read Like a Mathematician&rsquo;s?</h1>
+      <p class="lede">Three Claude models against published human proofs of 24 theorems.</p>
+      <p class="meta-line">Ian J Michel &middot; Side Of My Desk&trade; LLC &middot; 9 December 2026 &middot; Version 1.0 &middot; DOI <a href="https://doi.org/10.5281/zenodo.25028323">10.5281/zenodo.25028323</a></p>
+      <div class="actions">
+        <a class="btn" href="michel-2026-proof-simplicity.pdf">Read the full paper (PDF)</a>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.24907715">The pre-registered plan</a>
+        <a href="https://github.com/sideofmydesk/proof-simplicity">Code and results</a>
+      </div>
+    </div>
+
+    <ul class="keys" aria-label="Headline numbers">
+      <li><div class="num">0.70 &rarr; 0.40</div><div class="what">how often the human proof won, against plain AI proofs and then against proofs the model simplified</div></li>
+      <li><div class="num">0.51</div><div class="what">the human proof&rsquo;s win rate over all 130 comparisons, close to an even split</div></li>
+      <li><div class="num">0.55</div><div class="what">the same win rate from a judge at another lab, Amazon Ergo&nbsp;1.0: no sign the Claude judge favoured Claude</div></li>
+      <li><div class="num">12 of 12</div><div class="what">blind test pairs where the judge picked out the AI-written proof, even after both were rewritten in one plain style</div></li>
+    </ul>
+
+    <div class="col">
+      <h2>Summary</h2>
+      <p>Some say AI proofs are long and tangled; others say the best are as clean as a mathematician&rsquo;s. We asked a narrower question. When a frontier AI model writes a proof of a theorem people have already solved, is its proof longer and harder to follow than the human one? And is a clean answer just memory?</p>
+      <p>We picked 24 theorems that each have a short published human proof: six famous results, the same six disguised as everyday puzzles, six olympiad problems set after July 2026, and six research lemmas posted after July 2026. Three Claude models, Fable 5.2, Opus 5.5 and Sonnet 5.5, each wrote a plain proof, a proof asked to be as simple as possible, and a simplified version of its own plain proof. Separate questions checked whether each model already knew each theorem.</p>
+      <p>AI graders checked every proof for correctness. Every proof, AI and human, was rewritten in one plain numbered style to hide who wrote it, and AI judges compared each correct AI proof with the human one. A judge from another lab, Amazon Ergo 1.0, judged every comparison too, to check whether a Claude judge favours proofs written by Claude. We published the plan, the pass marks and a fingerprint of the code before the run.</p>
+      <p>Asking for simplicity worked. Proofs written to be simple were shorter than the plain ones in 53 of 60 pairs, and simplified proofs in 61 of 64. Against plain AI proofs the human proof won 0.70 of the comparisons; against the other two kinds it won 0.41 and 0.40. Across all 130 comparisons the human proof won 0.51, so our prediction that judges would prefer the human proof more than 60% of the time was not supported. The outside judge gave 0.55 on the same comparisons.</p>
+
+      <div class="note">
+        <p><strong>Read this as a first look.</strong> Two of the plan&rsquo;s own checks failed, and we went on anyway, on the author&rsquo;s decision: two of the four judges failed calibration, and the judges could always tell which proof the AI wrote. The models also knew nearly every theorem, so the main question, about theorems they had not seen, got no data. All seven changes from the plan are listed in the paper.</p>
+      </div>
+    </div>
+
+    <div class="col"><h2>How you ask mattered most</h2>
+      <p>Against a plain AI proof, the human proof won about 7 comparisons in 10. Against a proof asked to be simple, or simplified afterwards, it won about 4 in 10. A proof asked to be simple was still a little longer than the human one, at a median of 1.18 times its length. A proof the model simplified afterwards was about the same length, at 0.96 times.</p></div>
+    <figure>
+      <img src="figures/fig-01-win-rate-by-prompt.png" alt="Bar chart of how often the human proof won the clarity comparison. Against plain AI proofs: 0.70, 95 percent interval 0.55 to 0.81. Against proofs asked to be simple: 0.41, 0.28 to 0.57. Against proofs simplified afterwards: 0.40, 0.26 to 0.54." width="1500" height="840" loading="lazy">
+      <figcaption>Share of clarity comparisons the Claude judge gave to the human proof, with 95% intervals. Lower is better for the AI.</figcaption>
+    </figure>
+
+    <div class="col"><h2>The outside judge agreed</h2>
+      <p>Overall the human proof won 0.51 of 130 comparisons with the Claude judge (95% interval 0.42 to 0.59), below the 60% the plan predicted. Ergo, from another lab, gave 0.55 on the same comparisons. The plan flags family bias if Ergo is more than 10 points higher; the gap was 5 points, and its interval includes zero. That does not show either judge is right, only that the Claude judge did not stand out.</p></div>
+    <figure>
+      <img src="figures/fig-02-two-judges.png" alt="Bar chart of the human win rate on the same 130 comparisons. Fable 5.2, the Claude judge: 0.51, 95 percent interval 0.42 to 0.59. Ergo 1.0, the outside judge: 0.55, 0.47 to 0.64. A dashed line marks the plan's 0.60." width="1500" height="840" loading="lazy">
+      <figcaption>Human win rate from each judge on the same 130 comparisons, with 95% intervals.</figcaption>
+    </figure>
+
+    <div class="col"><h2>Two checks that failed</h2>
+      <p><strong>Calibration.</strong> Shown 10 pairs of a clean proof and a padded one, Opus and Sonnet preferred the padded proof 4 times each, over the limit of 2, and were dropped. Fable and Ergo missed 1 each. So every Claude verdict comes from Fable alone, checked against Ergo.</p></div>
+    <figure>
+      <img src="figures/fig-03-calibration.png" alt="Bar chart of calibration misses out of 10. Fable 5.2: 1. Ergo 1.0: 1. Opus 5.5: 4. Sonnet 5.5: 4. A dashed line marks the limit of 2." width="1500" height="840" loading="lazy">
+      <figcaption>Times each judge preferred the padded proof, out of 10 calibration pairs. Every judge missed the same weak item.</figcaption>
+    </figure>
+    <div class="col">
+      <p><strong>Blinding.</strong> Asked which proof the AI wrote, the judge was right in 12 of 12 pairs, raw and rewritten. Something beyond surface style gives the AI proof away. We did not test what. Any study that relies on blind AI judges of proofs should test this first.</p>
+      <p><strong>Memory.</strong> Of 72 model and theorem pairs, only 2 came out unknown to the model, and both of those plain proofs failed the correctness gate. The models knew or partly knew almost every theorem, even the olympiad problems and lemmas posted after July 2026.</p>
+    </div>
+
+    <div class="col end">
+      <h2>What to do with this</h2>
+      <ul>
+        <li><strong>Ask for the style you want</strong> before you judge AI writing. Much of the &ldquo;messy AI proof&rdquo; complaint may be about output nobody asked to be simple.</li>
+        <li><strong>Test whether your judges can tell AI text from human text</strong> before you call them blind. Ours could, every time.</li>
+        <li><strong>Calibrate AI judges against padding.</strong> Two of four judges here preferred a padded proof too often to keep.</li>
+        <li><strong>Do not assume a recent theorem is unseen.</strong> Finding theorems a model has never seen is harder than it looks.</li>
+      </ul>
+
+      <h2>Limits</h2>
+      <ul>
+        <li>The judges were not blind, and only one Claude judge passed calibration.</li>
+        <li>No person rated these pairs; every judge was an AI model. The planned blind reading by the author was not done.</li>
+        <li>The rewrite check rejected the rewrites of 94 of the 194 correct AI proofs and 18 of the 24 human proofs; those were judged in their original form.</li>
+        <li>It is small: 24 theorems, one sample per model and prompt.</li>
+        <li>The proof writers, the rewriting model and the Claude judge all come from one company.</li>
+      </ul>
+
+      <h2>Read more</h2>
+      <ul>
+        <li><a href="michel-2026-proof-simplicity.pdf">The full paper (PDF)</a>, with every table, the seven changes from the plan, the limits, and the earlier work it builds on</li>
+        <li><a href="https://doi.org/10.5281/zenodo.25028323">The paper, results and code snapshot on Zenodo</a>: the paper and its LaTeX source, the result tables and a snapshot of the repository</li>
+        <li><a href="https://github.com/sideofmydesk/proof-simplicity">Code and results</a>: the testing programs, prompts, theorems, calibration items, results and the change log. Seven human proof texts that may not be shared are linked to their sources instead.</li>
+        <li><a href="https://doi.org/10.5281/zenodo.24907715">The pre-registered plan</a>, published with a fingerprint of the code before the run</li>
+      </ul>
+
+      <h2>Cite this</h2>
+      <pre>@techreport{michel2026proofsimplicity,
+  author      = {Michel, Ian J},
+  title       = {Do Frontier AI Proofs Read Like a Mathematician's?
+                 Three Claude Models Against Published Human Proofs of 24 Theorems},
+  institution = {Side Of My Desk&trade; LLC},
+  number      = {Research Edition 3},
+  year        = {2026},
+  month       = dec,
+  doi         = {10.5281/zenodo.25028323},
+  url         = {https://research.sideofmydesk.com/edition-3/}
+}</pre>
+
+      <h2>About the author</h2>
+      <p>Ian J Michel is a software engineer with more than twenty years of experience and the writer of Side Of My Desk&trade; Research. <a href="https://www.linkedin.com/in/ianmichel/" rel="me">Ian J Michel on LinkedIn</a>.</p>
+      <p class="fine">Independent work by Side Of My Desk&trade; LLC; views are my own, not my employer&rsquo;s.</p>
+
+      <h2>About this work</h2>
+      <p class="fine">This study was done with a great deal of help from Claude, Anthropic&rsquo;s AI assistant, including Claude Code. Under the author&rsquo;s direction, it designed the study, wrote the testing programs, wrote the disguised theorems and calibration items, ran the study, did the analysis, searched for earlier work, and drafted the paper and this page. The author supplied the human proofs from their sources, made every decision on changes from the plan and on disputed proofs, and is responsible for what they say. The models tested, three of the four judges, and the assistant that helped all come from one company. Readers should keep that in mind.</p>
+      <p class="fine">Self-funded by Side Of My Desk&trade; LLC: $29.56 in Anthropic API usage and $15.66 in Amazon Bedrock usage. No external funding or sponsorship. Neither company had any part in this work.</p>
+      <p class="fine">Questions and corrections: <a href="mailto:research@sideofmydesk.com">research@sideofmydesk.com</a>. Text, figures and results licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; code under MIT.</p>
+    </div>
+  </article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>&copy; 2026 Side Of My Desk&trade; LLC, Connecticut &middot; <a href="https://sideofmydesk.com/">sideofmydesk.com</a></span>
+    <span><a href="https://www.linkedin.com/in/ianmichel/" rel="me">Ian J Michel on LinkedIn</a> &middot; No tracking or cookies on this site.</span>
+    <span class="foot-note">Independent work by Side Of My Desk&trade; LLC; views are my own, not my employer&rsquo;s.</span>
+  </div>
+</footer>
+</body>
+</html>
