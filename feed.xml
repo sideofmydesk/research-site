@@ -5,11 +5,19 @@
   <link href="https://research.sideofmydesk.com/feed.xml" rel="self"/>
   <link href="https://research.sideofmydesk.com/"/>
   <id>https://research.sideofmydesk.com/</id>
-  <updated>2026-12-10T01:00:00Z</updated>
+  <updated>2026-12-20T23:00:00Z</updated>
   <author>
     <name>Ian J Michel</name>
     <email>research@sideofmydesk.com</email>
   </author>
+  <entry>
+    <title>Research Edition 4: Five Erdős Problems, One Evening, One AI Agent</title>
+    <link href="https://research.sideofmydesk.com/edition-4/"/>
+    <id>https://research.sideofmydesk.com/edition-4/</id>
+    <published>2026-12-20T23:00:00Z</published>
+    <updated>2026-12-20T23:00:00Z</updated>
+    <summary>An AI agent spent one evening on five open Erdős problems, one session each, with every step logged. None was solved and nothing is new mathematics: two briefs were out of date, three results extend published numbers, and the one object it found had been found before. Later Lean work checked an odd-covering bound of 218,243,024, about 2.2 times a public result from 1 December.</summary>
+  </entry>
   <entry>
     <title>Research Edition 3: Do Frontier AI Proofs Read Like a Mathematician's?</title>
     <link href="https://research.sideofmydesk.com/edition-3/"/>
