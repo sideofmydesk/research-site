@@ -15,7 +15,7 @@ I picked five open problems from erdosproblems.com: #647, #710 with #711, #661, 
 | #647, a divisor puzzle | No solution up to 10^12, by three cross-checked programs | No: a reproduction of a June 2026 search |
 | #710 / #711, multiples in a short interval | Exact f(n) for every n up to 100,000,000; the published table stops at 10,000 | Values past 10,000 not found anywhere else; no theorem |
 | #661, distances between two point sets | 1,689 configurations counted exactly up to n = 100,000; no family trends to zero | No: a negative survey |
-| #7, odd covering systems | Lean-checked: any odd covering needs lcm above 218,243,024 | In degree only: a public Lean repository proved 10^8 on 1 December |
+| #7, odd covering systems | Lean-checked: any odd covering needs lcm above 218,243,024 | No: an earlier public Lean result, from 2 November, is about 7 times bigger |
 | #634, a triangle cut into congruent triangles | A triangle (18, 21, 24) cut into 63 triangles (2, 3, 4) | No: found earlier by Vico Bonfioli |
 
 Nothing was solved, and nothing here is new mathematics.
@@ -23,6 +23,8 @@ Nothing was solved, and nothing here is new mathematics.
 ![Problem #7: lower bounds on the lcm of an odd covering system](https://research.sideofmydesk.com/edition-4/figures/fig-01-odd-covering-bounds.png)
 
 For #7, the agent's SAT encoding stalled near N = 5,000, so it switched to a one-line counting bound and a short symmetric search, and ruled out every lcm up to 10^8. A later session proved the counting bound in Lean and pushed the checked bound to 218,243,024. The audit rebuilt it from scratch and replayed it through a second checker. But the counting bound is equation (1.2) of Zhi-Wei Sun's 2006 paper, and a public repository had proved 10^8 for the same statement two days before our Lean session. I built that repository and confirmed its theorem.
+
+*Correction, 20 December 2026:* after publishing, I found an earlier public Lean repository by Ryan Wu, dated 2 November, with a kernel-checked bound of 1,527,701,175. That is about 7 times ours, and it formalizes the same counting bound. So our #7 bound is a smaller reproduction, not a step forward. The first version of this post said otherwise.
 
 For #710, a different algorithm from the one in my brief reached n = 100,000,000 in 24 minutes on one core: f(10^8) = 276,630,465. Values up to n = 1,000 were later checked in Lean. Which growth law wins is still open; the data mildly favour n√(log n).
 
