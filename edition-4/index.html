@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Five Erd&#337;s Problems, One Evening, One AI Agent | Side Of My Desk&trade; Research</title>
+<meta name="description" content="An AI agent spent one evening on five open Erd&#337;s problems. None was solved and nothing is new mathematics. Here is what came back, what was already known, what was checked in Lean, and what it cost.">
+<link rel="canonical" href="https://research.sideofmydesk.com/edition-4/">
+<meta property="og:title" content="Five Erd&#337;s Problems, One Evening, One AI Agent">
+<meta property="og:description" content="Five open problems, one AI agent, one evening. No problem solved, no new mathematics, and a full record of what came back and what it cost.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://research.sideofmydesk.com/edition-4/">
+<meta property="og:image" content="https://research.sideofmydesk.com/edition-4/figures/fig-01-odd-covering-bounds.png">
+<!-- Google Scholar -->
+<meta name="citation_title" content="Five Erd&#337;s Problems, One Evening, One AI Agent: Results, Costs and How Far to Trust Them">
+<meta name="citation_author" content="Michel, Ian J">
+<meta name="citation_publication_date" content="2026/12/20">
+<meta name="citation_technical_report_institution" content="Side Of My Desk&trade; LLC">
+<meta name="citation_technical_report_number" content="Research Edition 4">
+<meta name="citation_pdf_url" content="https://research.sideofmydesk.com/edition-4/michel-2026-erdos-five-problems.pdf">
+<meta name="citation_doi" content="10.5281/zenodo.25462962">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%232c6a4d'/%3E%3Crect x='4' y='15' width='20' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='14' y='6' width='8' height='9' rx='1' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Side Of My Desk&trade; Research" href="/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Five Erdős Problems, One Evening, One AI Agent: Results, Costs and How Far to Trust Them",
+  "author": {"@type": "Person", "name": "Ian J Michel", "email": "research@sideofmydesk.com", "sameAs": "https://www.linkedin.com/in/ianmichel/", "affiliation": {"@type": "Organization", "name": "Side Of My Desk™ LLC"}},
+  "datePublished": "2026-12-20",
+  "publisher": {"@type": "Organization", "name": "Side Of My Desk™ LLC", "url": "https://sideofmydesk.com/"},
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://research.sideofmydesk.com/edition-4/",
+  "identifier": "https://doi.org/10.5281/zenodo.25462962",
+  "encoding": {"@type": "MediaObject", "contentUrl": "https://research.sideofmydesk.com/edition-4/michel-2026-erdos-five-problems.pdf", "encodingFormat": "application/pdf"}
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Side Of My Desk&trade; Research, home">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="2" y="15" width="24" height="3" rx="1.5" fill="currentColor"/><rect x="5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="20.5" y="18" width="2.5" height="8" rx="1" fill="currentColor"/><rect x="14" y="5" width="9" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 8.5h4M16.5 11.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Side Of My Desk&trade; <span>Research</span>
+    </a>
+    <a class="head-link" href="/">All editions</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <article class="wrap">
+    <div class="intro col">
+      <p class="eyebrow">Research Edition 4</p>
+      <h1>Five Erd&#337;s Problems, One Evening, One AI Agent</h1>
+      <p class="lede">No problem solved, no new mathematics, and a full record of what came back.</p>
+      <p class="meta-line">Ian J Michel &middot; Side Of My Desk&trade; LLC &middot; 20 December 2026 &middot; Version 1.0 &middot; DOI <a href="https://doi.org/10.5281/zenodo.25462962">10.5281/zenodo.25462962</a></p>
+      <div class="actions">
+        <a class="btn" href="michel-2026-erdos-five-problems.pdf">Read the full paper (PDF)</a>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25462962">The paper on Zenodo</a>
+      </div>
+    </div>
+
+    <ul class="keys" aria-label="Headline numbers">
+      <li><div class="num">0 of 5</div><div class="what">problems solved; nothing here is new mathematics</div></li>
+      <li><div class="num">2 of 5</div><div class="what">of my briefs were out of date, and the agent said so in its first few turns</div></li>
+      <li><div class="num">218,243,024</div><div class="what">the Lean-checked bound for problem #7, about 2.2 times a public Lean result from 1 December</div></li>
+      <li><div class="num">$63.94</div><div class="what">API-equivalent usage for the five problem sessions, 7 hours 42 minutes in one evening</div></li>
+    </ul>
+
+    <div class="col">
+      <h2>Summary</h2>
+      <p>People keep reporting AI progress on the Erd&#337;s problems. I wanted to see what one agent does with a handful of them when the rules are strict and every step is logged. I picked five open problems from erdosproblems.com: #647, #710 with #711, #661, #7 and #634. An AI coding agent, Claude Fable 5.2 running in Claude Code, got one session per problem on a small cloud machine, a one-page brief each, and one rule above all: nothing may be called a proof unless a proof assistant or an independent derivation backs it.</p>
+      <p>Nothing was solved. Two of my five briefs turned out to be out of date, and the agent caught both before computing. Three results extend published numbers. One object it found, a triangle cut into 63 congruent triangles, turned out to be known. Later sessions checked parts of two problems in the Lean proof assistant, and every one of those checked results also turned out to be known in kind, or a modest extension of something known.</p>
+
+      <div class="note">
+        <p><strong>Read this as a record, not as mathematics.</strong> No specialist in any of these areas has read it, and nothing here has been refereed. Most results are computational evidence: program output, cross-checked, but not machine-checked. The problem pages themselves refused every automated request, so &ldquo;open&rdquo; means &ldquo;recent papers and OEIS treat it as open&rdquo;.</p>
+      </div>
+    </div>
+
+    <div class="col">
+      <h2>What came back, problem by problem</h2>
+      <p><strong>#647, a divisor puzzle (&pound;25).</strong> Is there an n above 24 with m + &tau;(m) &le; n + 2 for every m below n? My brief asked for a search to 10<sup>12</sup>. Before writing any code, the agent found that 10<sup>12</sup> had been reached in June 2026, a search to 10<sup>22</sup> was claimed in September, and a Lean-checked result covers 10<sup>9</sup>. It told me, then ran the search anyway as a reproduction with three cross-checked programs: no such n up to 10<sup>12</sup>, in eight and a half minutes on two cores. Nothing new.</p>
+      <p><strong>#710 and #711, multiples in a short interval.</strong> f(n) is the shortest interval after n in which the k-th of n distinct numbers can be a multiple of k. The published table stops at n = 10,000. The agent threw out the algorithm in my brief and carried one matching from n to n + 1 instead, which reached every n up to 100,000,000 in 24 minutes on one core: f(10<sup>8</sup>) = 276,630,465. It checked the result against all 10,000 published values and against two other algorithms, and two runs in opposite orders gave byte-identical output. Values up to n = 1,000 were later checked in Lean. Which growth law wins is still open: the data mildly favour n&radic;(log n), and the agent put its own odds at 60:40.</p>
+    </div>
+    <figure>
+      <img src="figures/fig-02-f-of-n-ratios.png" alt="Line chart of f(n) divided by two textbook growth shapes, for n from 100 to 100,000,000. Against the upper-bound shape the ratio falls from 0.75 to 0.64. Against the lower-bound shape it rises from 0.93 to 1.10, still below the 1.2131 it must reach. The published table stops at n = 10,000." width="1500" height="840" loading="lazy">
+      <figcaption>f(n) against the two textbook shapes. Neither fits cleanly up to 10<sup>8</sup>. Values above n = 1,000 are computational evidence.</figcaption>
+    </figure>
+    <div class="col">
+      <p><strong>#661, distances between two point sets ($50).</strong> Can n red and n blue points have far fewer distinct red-to-blue distances than a lattice gives? The agent counted 1,689 configurations in 18 families exactly, up to n = 100,000. No family trends to zero, and each leading family matches a classical number-theory count to within 0.08%. A search like this can only ever say &ldquo;none of the ones I tried&rdquo;, and the agent said exactly that.</p>
+      <p><strong>#7, odd covering systems.</strong> Is there a covering system whose moduli are all odd? The agent&rsquo;s SAT encoding stalled near N = 5,000, so it switched to a one-line counting bound plus a short symmetric search, and ruled out every lcm up to 10<sup>8</sup>. A later session proved the counting bound in Lean and pushed the checked bound to 218,243,024, and an audit rebuilt it from scratch and replayed it through a second checker. Then the prior-work check settled it: the counting bound is equation (1.2) of Zhi-Wei Sun&rsquo;s 2006 paper, and a public Lean repository had proved 10<sup>8</sup> for the same statement on 1 December. I built that repository and confirmed its theorem. Ours is about 2.2 times bigger, a step in degree, not in kind.</p>
+    </div>
+    <figure>
+      <img src="figures/fig-01-odd-covering-bounds.png" alt="Bar chart, log scale, of lower bounds on the lcm of an odd covering system: 10,000 Lean-checked in July 2026; 1,000,000 implied by a classification but not certified; 100,000,000 in a public Lean repository on 1 December 2026; 218,243,024 Lean-checked and audited in this edition." width="1500" height="840" loading="lazy">
+      <figcaption>Problem #7: lower bounds on the lcm of an odd covering system. The step to 218,243,024 rests on a 2006 inequality by Sun.</figcaption>
+    </figure>
+    <div class="col">
+      <p><strong>#634, cutting a triangle into n congruent triangles.</strong> My brief said 19 was the smallest open case. A 2026 paper had already shown it impossible, and the agent said so. Its exact geometric search then found that the triangle with sides 18, 21, 24 can be cut into 63 congruent triangles with sides 2, 3, 4, and four separate checkers agree. It is not new: Beeson&rsquo;s paper credits Vico Bonfioli with an earlier 63-tiling of the same triangle by the same tile, and ours is a different cut. The search also found no tiling for twelve values of N up to 60 that no paper we could read ruled out. On 20 December, a last prior-work check found that a Bonfioli repository from 1 November already claims the full answer for every N up to 200, partly in Lean. So that part is an independent reproduction too.</p>
+    </div>
+
+    <div class="col end">
+      <h2>What I learned</h2>
+      <ul>
+        <li><strong>The agent&rsquo;s best habit was checking what was already known, first.</strong> Two of five briefs were stale, and it found out in its first few turns each time instead of handing me an old result as a new one. Every problem had relevant work from 2026.</li>
+        <li><strong>The good results came from the agent not following my plan.</strong> A different algorithm took one sequence from 10<sup>4</sup> to 10<sup>8</sup>, and dropping the SAT solver for a counting argument did the same for another bound. Where it did exactly what I wrote, I got a reproduction.</li>
+        <li><strong>Its cross-checks caught wrong ideas, not wrong code.</strong> Programs almost never disagreed. What the checks caught: a family of configurations that quietly broke the problem&rsquo;s rules, candidate lists cut off at an arbitrary bound, and a constant off by a factor of two.</li>
+        <li><strong>Don&rsquo;t trust its estimates or its memory.</strong> It predicted hours for a job that took five seconds, guessed thousands of near-misses where there were five, over-estimated its own cost by up to five times, and misremembered a theorem and a constant. It flagged or caught each of these itself.</li>
+        <li><strong>Access was the bottleneck, not intelligence or compute.</strong> It could not read the site the problems come from, could not read past the first part of long papers, and could not ask anyone. A specialist would have spent the first hour in the library, or sent one email. Two of the earlier results that undercut this work were on GitHub, which the sessions never read.</li>
+        <li><strong>Machine-checking is the expensive part.</strong> The five problem sessions came to $63.94 of API-equivalent usage. The Lean sessions that followed came to $256.45, about four times as much, not counting the audit, and every checked result was known in kind.</li>
+      </ul>
+
+      <h2>How far to trust each result</h2>
+      <ul>
+        <li><strong>Checked in Lean:</strong> #7 to lcm &gt; 218,243,024 and the counting bound it uses; f(n) for n &le; 1,000; F(n) = 2n &minus; 1 for n from 2 to 10. Audited by a fresh rebuild and a second replay through Lean&rsquo;s kernel by a separate tool.</li>
+        <li><strong>Verified construction:</strong> the 63-tiling, an object anyone can check from its coordinates; checked by four programs, not by a proof assistant.</li>
+        <li><strong>Computational evidence:</strong> everything else. Cross-checked program output, not machine-checked.</li>
+      </ul>
+
+      <h2>Limits</h2>
+      <ul>
+        <li>No specialist has read any of it. Nothing is refereed.</li>
+        <li>The problem pages on erdosproblems.com could not be read by the agent or by my later checks, so no problem&rsquo;s status was read at its source.</li>
+        <li>Every program, checker and proof here was written by one AI model family. Independent implementations may still share a misconception.</li>
+        <li>One run per problem, no comparison with another model, and no control for how specific each brief was.</li>
+        <li>&ldquo;Not found&rdquo; is not &ldquo;new&rdquo;. The agent searched arXiv and OEIS through a summarising tool, and never read GitHub, where two of the earlier results that undercut this work were.</li>
+        <li>The code, Lean proofs and run records are not public yet. They will follow once they have been checked for secrets, and this page will link them.</li>
+      </ul>
+
+      <h2>Read more</h2>
+      <ul>
+        <li><a href="michel-2026-erdos-five-problems.pdf">The full paper (PDF)</a>, with every number, the command and checksum behind each claim, the costs, the Lean audit and all the earlier work it builds on</li>
+        <li><a href="https://doi.org/10.5281/zenodo.25462962">The paper on Zenodo</a></li>
+      </ul>
+
+      <h2>Cite this</h2>
+      <pre>@techreport{michel2026erdosfive,
+  author      = {Michel, Ian J},
+  title       = {Five Erd{\H{o}}s Problems, One Evening, One AI Agent:
+                 Results, Costs and How Far to Trust Them},
+  institution = {Side Of My Desk&trade; LLC},
+  number      = {Research Edition 4},
+  year        = {2026},
+  month       = dec,
+  doi         = {10.5281/zenodo.25462962},
+  url         = {https://research.sideofmydesk.com/edition-4/}
+}</pre>
+
+      <h2>About the author</h2>
+      <p>Ian J Michel is a software engineer with more than twenty years of experience and the writer of Side Of My Desk&trade; Research. <a href="https://www.linkedin.com/in/ianmichel/" rel="me">Ian J Michel on LinkedIn</a>.</p>
+      <p class="fine">Independent work by Side Of My Desk&trade; LLC; views are my own, not my employer&rsquo;s.</p>
+
+      <h2>About this work</h2>
+      <p class="fine">The subject of this edition is an AI agent, so the AI did most of the work: Claude Fable 5.2 in Claude Code ran the five problem sessions, wrote every program, checker and Lean proof, audited the Lean, searched for earlier work, and drafted the paper and this page. The author chose the problems, wrote the briefs, approved the Lean statement for #7 in advance, made every decision on what to publish, and is responsible for what it says. The agent, the checkers and the assistant that helped all come from one company. Readers should keep that in mind.</p>
+      <p class="fine">Self-funded by Side Of My Desk&trade; LLC. The sessions ran on a Claude subscription, so the dollar figures are API-equivalent usage as the tool reports it, not money paid. The compute was a 4-core cloud virtual machine. No external funding or sponsorship. Anthropic had no part in this work.</p>
+      <p class="fine">Questions and corrections: <a href="mailto:research@sideofmydesk.com">research@sideofmydesk.com</a>. Text, figures and results licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; code, when published, under MIT.</p>
+    </div>
+  </article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>&copy; 2026 Side Of My Desk&trade; LLC, Connecticut &middot; <a href="https://sideofmydesk.com/">sideofmydesk.com</a></span>
+    <span><a href="https://www.linkedin.com/in/ianmichel/" rel="me">Ian J Michel on LinkedIn</a> &middot; No tracking or cookies on this site.</span>
+    <span class="foot-note">Independent work by Side Of My Desk&trade; LLC; views are my own, not my employer&rsquo;s.</span>
+  </div>
+</footer>
+</body>
+</html>
