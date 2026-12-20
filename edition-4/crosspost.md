@@ -53,7 +53,7 @@ For #634, the search also found no tiling for twelve values of N up to 60 that n
 ## Read more
 
 - [The edition page](https://research.sideofmydesk.com/edition-4/)
-- [The full paper on Zenodo](https://doi.org/10.5281/zenodo.25462962)
+- [The full paper on Zenodo](https://doi.org/10.5281/zenodo.25465055)
 
 The subject of this edition is an AI agent, so the AI did most of the work: Claude in Claude Code ran the five sessions, wrote every program, checker and Lean proof, audited the Lean, searched for earlier work, and drafted the paper and this post. I chose the problems, wrote the briefs, approved the Lean statement for #7 in advance, decided what to publish, and am responsible for what it says. The agent, the checkers and the assistant that helped all come from one company. Readers should keep that in mind.
 
