@@ -1,0 +1,6 @@
+# The feed is listed as a sitemap too, so each new edition is found when its launch updates feed.xml.
+User-agent: *
+Allow: /
+
+Sitemap: https://research.sideofmydesk.com/sitemap.xml
+Sitemap: https://research.sideofmydesk.com/feed.xml
